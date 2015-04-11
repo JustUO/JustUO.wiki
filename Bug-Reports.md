@@ -19,7 +19,7 @@ Steps to producing a quality bug report.  Help save our time, and yours too!
 
 > Trammel teleporters in Despise not working
 
-> The teleporters in Despise aren't working and send you to the wrong location.
+> The teleporters in level 2/3 of Despise aren't working properly.  They send you to the wrong location.
 
 > OS:  Debian GNU/Linux 3.16-amd64
 
