@@ -33,3 +33,5 @@ Steps to producing a quality bug report.  Help save our time, and yours too!
 
 > Additional info:  
 > I haven't installed anything custom, my install is just a stock JustUO install
+
+### Issues not submitted using this format (or something like it) are likely to be closed/ignored.
