@@ -1,7 +1,7 @@
 Steps to producing a quality bug report.  Help save our time, and yours too!
 
 1. Ensure you are using the latest stable version of JustUO.
-2. Check to see that if your bug has already been reported.
+2. Check to see if your bug has already been reported.
 3. File each issue separately, using the template below.
 4. Create a new issue using the GitHub interface.
 
