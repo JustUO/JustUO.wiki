@@ -9,7 +9,7 @@ Steps to producing a quality bug report.  Help save our time, and yours too!
 
 * `TITLE` - a title such as "spawns not working in trinsic" is much better than "fix trinsic fgts"
 * `DESCRIPTION` - a thorough explanation of what exactly your problem is
-* `OPERATING SYSTEM` - are you on Windows?  Mac OS X?  Linux?  Are you using MONO?  Which versions?
+* `OPERATING SYSTEM` - is your server running on Windows?  Mac OS X?  Linux?  Are you using MONO?  Which versions?
 * `STEPS TO REPRODUCE` - the steps required to produce your bug.  if we can't duplicate or reproduce it on our systems, we can't fix it.  You need to be very explicit.
 * `EXPECTED RESULT` - what should happen if everything was working correctly
 * `ACTUAL RESULT` - what actually happens
